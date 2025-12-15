@@ -1,0 +1,28 @@
+.section {
+  padding: 2.25rem 1rem;
+}
+.section h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+.section ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.section li {
+  background: rgba(255,255,255,0.03);
+  padding: 1rem;
+  border-radius: 8px;
+  color: rgba(255,255,255,0.92);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+@media (max-width: 520px) {
+  .section { padding: 1.25rem 0.75rem; }
+  .section ul { grid-template-columns: 1fr; }
+}

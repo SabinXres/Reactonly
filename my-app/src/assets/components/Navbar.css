@@ -1,0 +1,34 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  background: transparent;
+  padding: 0.75rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+.navbar ul {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+.navbar a {
+  color: rgba(255,255,255,0.92);
+  text-decoration: none;
+  padding: 0.35rem 0.5rem;
+  font-weight: 600;
+  transition: color 160ms ease, background-color 160ms ease;
+  border-radius: 6px;
+}
+.navbar a:hover {
+  color: #ffffff;
+  background: rgba(100,108,255,0.12);
+}
+
+@media (max-width: 560px) {
+  .navbar ul { gap: 0.6rem; }
+  .navbar { padding: 0.5rem; }
+}
